@@ -6,8 +6,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-KERNZZY-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000&color=1c1f26)](https://www.linkedin.com/in/kernzzy)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-000000?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000000&color=1c1f26)](https://crazzzy.netlify.app/)
-[![X](https://img.shields.io/badge/X-@KERNZZY-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000&color=1c1f26)](https://x.com/kernzzy)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-KERNZZY-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000&color=1c1f26)](https://instagram.com/kernzzy)
+[![](https://img.shields.io/badge/X-@KERNZZY-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000&color=1c1f26)](https://x.com/kernzzy)
+[![](https://img.shields.io/badge/INSTAGRAM-KERNZZY-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000&color=1c1f26)](https://instagram.com/kernzzy)
 
 </div>
 
