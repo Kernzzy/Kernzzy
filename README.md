@@ -21,7 +21,6 @@ I'm **Krishna Upadhyay**, known online as **Kenzzy**. I run a one-person, AI-nat
 
 I'm CMO at **Bharat Dhwaj Appliances**, where I run brand and LinkedIn growth for a Made-in-India home appliance label. I've worked with clients in India, the UAE, Saudi Arabia and the US, and I'm studying BCA at HI-TECH Institute of Engineering and Technology, Ghaziabad.
 
-Right now I'm building **SIGNAL K**, a 3D immersive portfolio in HTML, CSS, JavaScript, GSAP and Three.js.
 
 ## Stack
 
